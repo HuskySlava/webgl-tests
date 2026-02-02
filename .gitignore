@@ -1,0 +1,13 @@
+# IDE
+.idea/
+
+# Node
+/node_modules
+
+# Compiled output
+/dist
+/tmp
+/ts-src/public/wasm
+
+# System files
+.DS_Store

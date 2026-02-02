@@ -1,0 +1,17 @@
+{
+  "name": "webgl-tests",
+  "version": "1.0.0",
+  "description": "WebGL tests",
+  "main": "index.js",
+  "scripts": {
+	  "start": "vite serve",
+	  "build": "npx vite build",
+	  "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Slava Mihaelov",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1"
+  }
+}
